@@ -172,6 +172,45 @@ function Projects() {
 
         </div>
 
+              {/* PROJECT 4 */}
+        <div className="bg-[#12544F]/25 rounded-3xl p-7 flex items-center justify-between border border-[#8BBB92]/10 hover:border-[#2A835F]/50 transition-all duration-300">
+
+          <div className="flex gap-10 items-start">
+
+            <h1 className="text-6xl font-bold text-[#2A835F]/50">
+              04
+            </h1>
+
+            <div>
+
+              <h2 className="text-3xl font-bold mb-3">
+                UNNATI
+              </h2>
+
+              <p className="text-[#AFC0BC] text-lg max-w-3xl leading-relaxed mb-5">
+               UNNATI is an AI-driven platform that helps rural entrepreneurs evaluate business opportunities in their local area.
+It analyzes market feasibility, competition, pricing, and opportunities, then provides suitable financial and government scheme guidance.
+              </p>
+
+              <div className="flex gap-4 flex-wrap">
+
+                
+
+                <span className="px-5 py-2 rounded-xl border border-[#2A835F]/60 text-[#8BBB92]">
+                  Ongoing
+                </span>
+
+                
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+        </div>
+
 
         {/* MORE PROJECTS */}
         <div className="text-center pt-10">
