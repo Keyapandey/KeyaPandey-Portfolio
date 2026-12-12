@@ -1,11 +1,7 @@
 import { Eye, Download } from "lucide-react";
 
 function Resume() {
-  const resumeUrl =
-    window.location.origin + "/Resume_fixed.pdf";
-
-  const googleViewerUrl =
-    `https://docs.google.com/gview?embedded=1&url=${encodeURIComponent(resumeUrl)}`;
+  
 
   return (
     <div
@@ -35,7 +31,7 @@ function Resume() {
 
               {/* VIEW */}
               <a
-  href="public/KEYA PANDEY RESUME.pdf"
+  href="/KEYA PANDEY RESUME.pdf"
   target="_blank"
   rel="noopener noreferrer"
   className="px-8 py-4 rounded-2xl border border-[#2A835F]/60 text-[#F2F4F1] text-xl hover:bg-[#2A835F] hover:text-[#F2F4F1] transition duration-300"
@@ -48,8 +44,8 @@ function Resume() {
 
               {/* DOWNLOAD */}
               <a
-                href="/keya_resume_1.pdf"
-                download="Keya_Pandey_Resume.pdf"
+                href="/KEYA PANDEY RESUME.pdf"
+                download="KEYA PANDEY RESUME.pdf"
                 className="px-8 py-4 rounded-2xl border border-[#2A835F]/60 text-[#F2F4F1] text-xl hover:bg-[#2A835F] hover:text-[#F2F4F1] transition duration-300"
               >
                 <div className="flex items-center gap-3">
